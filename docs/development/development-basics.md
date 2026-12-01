@@ -48,7 +48,7 @@ The table lists the tools required for local preview and documentation builds.
 
     ```bash
     uv run --no-project --python 3.12 \
-      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.3.4#subdirectory=packages/sternbild-docs" \
+      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.5.0#subdirectory=packages/sternbild-docs" \
       sternbild-docs check-headings
     ```
 
@@ -64,7 +64,7 @@ The table lists the tools required for local preview and documentation builds.
       --with mkdocs-material==9.8.1 \
       --with mkdocs-awesome-nav==3.3.0 \
       --with pymdown-extensions==13.1 \
-      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.3.4#subdirectory=packages/sternbild-docs" \
+      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.5.0#subdirectory=packages/sternbild-docs" \
       mkdocs serve
     ```
 
@@ -76,7 +76,7 @@ The table lists the tools required for local preview and documentation builds.
       --with mkdocs-material==9.8.1 \
       --with mkdocs-awesome-nav==3.3.0 \
       --with pymdown-extensions==13.1 \
-      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.3.4#subdirectory=packages/sternbild-docs" \
+      --with "git+https://github.com/AhmedKhan-GH/organization@docs-v2.5.0#subdirectory=packages/sternbild-docs" \
       mkdocs build --strict -d build/docs-site
     ```
 
