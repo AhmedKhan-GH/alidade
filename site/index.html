@@ -16,6 +16,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family: "Sternbild Display"; src: url("https://ahmedkhan-gh.github.io/organization/assets/fonts/SternbildDisplay-Regular.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Alidade Display"; src: url("https://ahmedkhan-gh.github.io/organization/assets/fonts/AlidadeDisplay-Regular.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Astrolabe Display"; src: url("https://ahmedkhan-gh.github.io/organization/assets/fonts/AstrolabeDisplay-Regular.woff2") format("woff2"); font-display: swap; }
   @font-face { font-family: "Plex Condensed"; src: url("https://ahmedkhan-gh.github.io/organization/assets/fonts/IBMPlexSansCondensed-Regular.ttf") format("truetype"); font-display: swap; }
 
   /* The Sternbild palette, as on the Caliper site. */
@@ -61,9 +63,10 @@
   .aura { position: absolute; left: 50%; top: 0; width: 1600px; height: 980px; transform: translateX(-50%); pointer-events: none; }
   .hero .wrap { position: relative; }
   .hero-mark { width: 136px; height: 136px; margin: 0 auto 26px; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .45)); }
-  /* The name is the hero's headline; the trailing letter-space is padded on the left so the word sits centred. */
-  .hero h1 { font: clamp(44px, 10.5vw, 116px)/1 var(--display); letter-spacing: .16em; padding-left: .16em; margin: 0 auto;
-             font-weight: normal; text-transform: uppercase; text-shadow: 0 18px 44px rgba(0, 0, 0, .55); }
+  /* The name is the hero's headline, set in Alidade Display with built-in kerning and no extra tracking. */
+  .hero h1 { font: clamp(44px, 10.5vw, 116px)/1 "Alidade Display", var(--display); letter-spacing: 0; padding-left: 0; margin: 0 auto;
+             font-weight: normal; font-kerning: normal; font-feature-settings: "kern" 1; font-synthesis: none;
+             text-transform: uppercase; text-shadow: 0 18px 44px rgba(0, 0, 0, .55); }
   .tagline { font: clamp(15px, 2vw, 22px)/1.4 var(--text); letter-spacing: .2em; padding-left: .2em; text-transform: uppercase;
              color: var(--secondary); margin: 22px auto 26px; max-width: 980px; text-wrap: balance; }
   .lede { color: var(--secondary); font-size: clamp(17px, 1.9vw, 20px); max-width: 720px; margin: 0 auto 36px; text-wrap: pretty; }   /* as on the Caliper site */
@@ -88,6 +91,10 @@
   .stage .step { font: 12px/1 var(--text); letter-spacing: .26em; color: var(--bronze); text-transform: uppercase; }
   .stage img { width: 104px; height: 104px; margin: 14px 0 10px; }
   .stage .name { font: 20px/1 var(--display); letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; }
+  .stage .name.font-alidade,
+  .stage .name.font-astrolabe { letter-spacing: 0; padding-left: 0; font-kerning: normal; font-feature-settings: "kern" 1; font-synthesis: none; }
+  .stage .name.font-alidade { font-family: "Alidade Display", var(--display); }
+  .stage .name.font-astrolabe { font-family: "Astrolabe Display", var(--display); }
   .stage .role { color: var(--faint); font-size: 15px; line-height: 1.4; }
   .stage .visit { margin-top: 8px; font: 12px/1 var(--text); letter-spacing: .18em; text-transform: uppercase; color: var(--secondary); }
   a.stage:hover .visit { color: var(--bronze-hover); }
@@ -119,7 +126,7 @@
 <body>
 <sternbild-bar variant="product"><a href="https://ahmedkhan-gh.github.io/organization/">Sternbild</a></sternbild-bar>
 
-<sternbild-product-header name="Alidade" home="#top" icon="https://ahmedkhan-gh.github.io/organization/assets/alidade-icon-minerals.svg">
+<sternbild-product-header name="Alidade" font="alidade" home="#top" icon="https://ahmedkhan-gh.github.io/organization/assets/alidade-icon-minerals.svg">
   <a href="docs/">Docs</a>
   <span data-style="outline" role="link" aria-disabled="true" title="Download in preparation">Download</span>
 </sternbild-product-header>
@@ -167,9 +174,9 @@
       <h2>Alidade, then Astrolabe</h2>
       <p class="intro">Learn the niche of your field in Alidade, and then do the work at speed in Astrolabe.</p>
       <div class="flow">
-        <div class="stage here" aria-current="page"><span class="step">Learn</span><img src="https://ahmedkhan-gh.github.io/organization/assets/alidade-icon-minerals.svg" alt="" width="104" height="104"><span class="name">Alidade</span><span class="role">Learning harness</span></div>
+        <div class="stage here" aria-current="page"><span class="step">Learn</span><img src="https://ahmedkhan-gh.github.io/organization/assets/alidade-icon-minerals.svg" alt="" width="104" height="104"><span class="name font-alidade">Alidade</span><span class="role">Learning harness</span></div>
         <svg class="flow-arrow" viewBox="0 0 132 24" preserveAspectRatio="none" aria-hidden="true"><line x1="14" y1="12" x2="110" y2="12"/><path d="M118 12 L106 6.5 L106 17.5 Z"/></svg>
-        <a class="stage" href="https://ahmedkhan-gh.github.io/astrolabe/"><span class="step">Work</span><img src="https://ahmedkhan-gh.github.io/organization/assets/astrolabe-icon-minerals.svg" alt="" width="104" height="104"><span class="name">Astrolabe</span><span class="role">Intelligence augmented productivity framework</span><span class="visit">Visit &rarr;</span></a>
+        <a class="stage" href="https://ahmedkhan-gh.github.io/astrolabe/"><span class="step">Work</span><img src="https://ahmedkhan-gh.github.io/organization/assets/astrolabe-icon-minerals.svg" alt="" width="104" height="104"><span class="name font-astrolabe">Astrolabe</span><span class="role">Intelligence augmented productivity framework</span><span class="visit">Visit &rarr;</span></a>
       </div>
     </div>
   </section>
