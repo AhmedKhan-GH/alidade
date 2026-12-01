@@ -29,7 +29,7 @@ plugins:
   - awesome-nav
   - sternbild:
       icon: assets/brand/alidade-icon-minerals.svg
-      # product_font: alidade
+      product_font: alidade
 markdown_extensions:
   - admonition
   - attr_list

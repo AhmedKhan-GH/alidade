@@ -19,4 +19,4 @@ Local preview, validation, and build paths across the static site and documentat
 
 Edits in `site/index.html` require no build step. Start a local HTTP server for `site/` to inspect changes in a browser.
 
-Documentation edits in `docs/` and `mkdocs.yml` use isolated `uv` commands with Python `3.12` and `sternbild-docs` at tag `docs-v2.3.2`. The workflow in `.github/workflows/pages.yml` runs the same `sternbild-docs check-headings` check and `mkdocs build --strict` command before it deploys `_pages/` to GitHub Pages. See [Development Basics](development-basics.md) for step-by-step commands and error remedies.
+Documentation edits in `docs/` and `mkdocs.yml` use isolated `uv` commands with Python `3.12` and `sternbild-docs` at tag `docs-v2.3.4`. The workflow in `.github/workflows/pages.yml` runs the same `sternbild-docs check-headings` check and `mkdocs build --strict` command before it deploys `_pages/` to GitHub Pages. See [Development Basics](development-basics.md) for step-by-step commands and error remedies.
